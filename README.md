@@ -1,9 +1,7 @@
 # pbtkhoa/tap
 
-Homebrew formulas for [Lumeter](https://github.com/pbtkhoa/lumeter), a native, read-only monitor for coding agents on macOS.
+Homebrew tap for my apps.
 
-```sh
-brew install pbtkhoa/tap/lumeter
-```
-
-Needs macOS 14 or later on Apple silicon. The formula is added with the first Lumeter release and updated by its release workflow.
+| App | What it is | Install |
+|---|---|---|
+| [Lumeter](https://github.com/pbtkhoa/lumeter) | Native, read-only monitor for coding agents on macOS. Needs macOS 14 or later on Apple silicon | `brew install pbtkhoa/tap/lumeter` (from v0.1.0, not released yet) |
